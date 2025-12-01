@@ -25,6 +25,7 @@ import '../styles/pages/LoginPage.css';
 
 const { Title, Text } = Typography;
 
+
 const LoginPage = () => {
   const { handleLoginSuccess } = useContext(UserContext);
   const navigate = useNavigate();
@@ -40,7 +41,7 @@ const LoginPage = () => {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [currentUser, setCurrentUser] = useState(null);
 
-  const API_BASE_URL = 'http://localhost:8000';
+  const API_BASE_URL = 'https://kotbd.kapucl.be/api';
 
   // Check if admin setup is required and if user is already authenticated
   useEffect(() => {
